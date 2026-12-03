@@ -8,3 +8,6 @@ data/cooper.copc.laz
 data/products
 spike/lion.copc.laz
 spike/*.png
+
+# Local editor settings
+.vscode/
